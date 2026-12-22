@@ -1,9 +1,7 @@
 /* ==========================================================================
    responsive.css — Mobile First расширения
-   Подключается после style.css на всех страницах.
    ========================================================================== */
 
-/* Планшет: 768px */
 @media (min-width: 768px) {
   .container { padding-inline: 24px; }
 
@@ -67,7 +65,6 @@
 
   .product__info h1 { font-size: 32px; }
 
-  /* На планшете и выше показываем таблицу, карточки скрываем */
   .spec-cards { display: none; }
 
   .order-form {
@@ -85,9 +82,12 @@
   }
 
   .contact-map { height: 350px; }
+
+  .catalog-controls {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
-/* Небольшой desktop: 1024px */
 @media (min-width: 1024px) {
   .section { padding: 48px 0; }
   .section h2 { font-size: 28px; margin-bottom: var(--space-lg); }
@@ -107,14 +107,12 @@
   }
 }
 
-/* Широкий desktop: 1440px */
 @media (min-width: 1440px) {
   .container { max-width: 1200px; }
   .gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .hero { padding: 80px 0; }
 }
 
-/* prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
