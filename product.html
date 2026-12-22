@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Диван «Босые ноги» — МебельДива">
+  <title>Диван «Босые ноги» — МебельДива</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">МебельДива</a>
+      <p class="subtitle">Мастерская необычной мебели на заказ</p>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html">Корзина (<span id="cart-count">0</span>)</a></li>
+          <li><a href="order.html">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section">
+      <div class="container">
+        <nav aria-label="Хлебные крошки">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li aria-current="page">Диван «Босые ноги»</li>
+          </ol>
+        </nav>
+
+        <article class="product">
+          <div class="product__media">
+            <img src="images/item-1.jpg" alt="Диван в виде гигантских ступней" width="640" height="480">
+          </div>
+          <div class="product__info">
+            <p class="product__badge">Новинка</p>
+            <h1>Диван «Босые ноги»</h1>
+            <p class="product__lead">Диван, который так и просится, чтобы вы с него не вставали. Создан для тех, кто ценит комфорт и не боится показать миру свои ступни.</p>
+            <p class="product__price">от 121 989 ₽</p>
+            <div class="product__actions">
+              <a href="order.html" class="button">Оформить заявку</a>
+              <a href="catalog.html" class="button button--secondary">Назад в каталог</a>
+            </div>
+          </div>
+        </article>
+
+        <section class="section" aria-labelledby="specs-title">
+          <h2 id="specs-title">Характеристики</h2>
+          <div class="table-wrapper" tabindex="0" aria-label="Таблица характеристик прокручивается горизонтально">
+            <table class="product-table">
+              <caption>Технические характеристики дивана «Босые ноги»</caption>
+              <thead><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Материал каркаса</th><td>Металл</td></tr>
+                <tr><th scope="row">Обивка</th><td>Экокожа</td></tr>
+                <tr><th scope="row">Ножки</th><td>Алюминий</td></tr>
+                <tr><th scope="row">Срок изготовления</th><td>3–6 недель</td></tr>
+                <tr><th scope="row">Доставка</th><td>По всей России</td></tr>
+                <tr><th scope="row">Гарантия</th><td>24 месяца</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <dl class="spec-cards" aria-label="Характеристики в карточном виде">
+            <div class="spec-card"><dt>Материал каркаса</dt><dd>Металл</dd></div>
+            <div class="spec-card"><dt>Обивка</dt><dd>Экокожа</dd></div>
+            <div class="spec-card"><dt>Ножки</dt><dd>Алюминий</dd></div>
+            <div class="spec-card"><dt>Срок изготовления</dt><dd>3–6 недель</dd></div>
+            <div class="spec-card"><dt>Доставка</dt><dd>По всей России</dd></div>
+            <div class="spec-card"><dt>Гарантия</dt><dd>24 месяца</dd></div>
+          </dl>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Мастерская «МебельДива». Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

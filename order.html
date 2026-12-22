@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка — МебельДива</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">МебельДива</a>
+      <p class="subtitle">Мастерская необычной мебели на заказ</p>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html">Корзина (<span id="cart-count">0</span>)</a></li>
+          <li><a href="order.html" class="active" aria-current="page">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section section--muted">
+      <div class="container">
+        <h1>Оставить заявку</h1>
+        <p class="order-intro">Опишите, какую необычную мебель вы хотите — и мы свяжемся с вами.</p>
+
+        <form id="order-form" class="order-form" novalidate>
+          <div class="field">
+            <label for="order-name">Ваше имя *</label>
+            <input type="text" id="order-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="order-email">Email *</label>
+            <input type="email" id="order-email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="order-phone">Телефон</label>
+            <input type="tel" id="order-phone" name="phone" autocomplete="tel" placeholder="+7 900 000-00-00">
+          </div>
+          <div class="field field--full">
+            <label for="order-comment">Комментарий</label>
+            <textarea id="order-comment" name="comment" rows="4"></textarea>
+          </div>
+          <div class="field field--full">
+            <button type="submit" class="button">Отправить заявку</button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Мастерская «МебельДива». Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/validation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

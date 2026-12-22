@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина — МебельДива</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">МебельДива</a>
+      <p class="subtitle">Мастерская необычной мебели на заказ</p>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html" class="active" aria-current="page">Корзина (<span id="cart-count">0</span>)</a></li>
+          <li><a href="order.html">Заявка</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="section">
+      <div class="container">
+        <h1>Корзина</h1>
+
+        <div id="cart-empty" class="catalog-empty">
+          <p>Корзина пуста. Перейдите в каталог, чтобы добавить товары.</p>
+          <a href="catalog.html" class="button">В каталог</a>
+        </div>
+
+        <ul id="cart-list" class="cart-list"></ul>
+
+        <p class="cart-total">Итого: <strong id="cart-total">0 ₽</strong></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Мастерская «МебельДива». Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

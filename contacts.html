@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакты мастерской «МебельДива»">
+  <title>Контакты — МебельДива</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">МебельДива</a>
+      <p class="subtitle">Мастерская необычной мебели на заказ</p>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+        <ul class="site-nav__list" id="site-nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="cart.html">Корзина (<span id="cart-count">0</span>)</a></li>
+          <li><a href="order.html">Заявка</a></li>
+          <li><a href="contacts.html" class="active" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero">
+      <div class="container">
+        <h1>Наши контакты</h1>
+        <p>Свяжитесь с нами любым удобным способом, или приезжайте в гости!</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h2>Как нас найти</h2>
+            <p><strong>📍 Адрес:</strong><br> г. Москва, Юго-Восточный административный округ, район Печатники</p>
+            <p><strong>📞 Телефон:</strong><br> <a href="tel:+7987654321">8 987 65 43 21</a></p>
+            <p><strong>✉️ Email:</strong><br> <a href="mailto:mebeldiva@mail.ru">mebeldiva@mail.ru</a></p>
+            <p><strong>🕒 Режим работы:</strong><br> Пн-Вс: с 10:00 до 20:00</p>
+          </div>
+          <div class="contact-map">
+            <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A9f02d54172d1e1caceaf5518ea81a99e7f968fbb8488f8ec1011cd95a0f0dd04&source=constructor" title="Карта: как нас найти — Москва, район Печатники" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Мастерская «МебельДива». Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+/* ==========================================================================
+   responsive.css — Mobile First расширения
+   Подключается после style.css на всех страницах.
+   ========================================================================== */
+
+/* Планшет: 768px */
+@media (min-width: 768px) {
+  .container { padding-inline: 24px; }
+
+  .site-header {
+    padding: var(--space-lg) 0;
+    text-align: left;
+  }
+
+  .logo { font-size: 36px; }
+
+  .site-header .container {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "logo nav"
+      "subtitle nav";
+    align-items: center;
+    gap: 0 24px;
+  }
+
+  .logo { grid-area: logo; }
+  .subtitle { grid-area: subtitle; margin: 0; }
+  .site-nav { grid-area: nav; }
+
+  .nav-toggle { display: none; }
+
+  .site-nav__list {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin: 0;
+  }
+
+  .site-nav a { padding: 8px 4px; }
+
+  .site-nav a:hover,
+  .site-nav a.active {
+    background: none;
+    text-decoration: underline;
+  }
+
+  .hero { padding: 64px 0; }
+  .hero h1, .hero h2 { font-size: 32px; }
+  .hero p { font-size: 18px; }
+
+  .services {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .product {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .product__info h1 { font-size: 32px; }
+
+  /* На планшете и выше показываем таблицу, карточки скрываем */
+  .spec-cards { display: none; }
+
+  .order-form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    max-width: 720px;
+  }
+
+  .field--full { grid-column: 1 / -1; }
+
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .contact-map { height: 350px; }
+}
+
+/* Небольшой desktop: 1024px */
+@media (min-width: 1024px) {
+  .section { padding: 48px 0; }
+  .section h2 { font-size: 28px; margin-bottom: var(--space-lg); }
+
+  .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .product { gap: 48px; }
+
+  .catalog-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .filters {
+    position: sticky;
+    top: 16px;
+  }
+}
+
+/* Широкий desktop: 1440px */
+@media (min-width: 1440px) {
+  .container { max-width: 1200px; }
+  .gallery-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hero { padding: 80px 0; }
+}
+
+/* prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; animation: none !important; }
+}
